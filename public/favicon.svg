@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Urbsetrus">
+  <rect width="64" height="64" fill="#07090b"/>
+  <circle cx="32" cy="32" r="26" fill="none" stroke="#b7c9c2" stroke-width="1.4" opacity="0.7"/>
+  <path d="M12 40 L26 24 L34 34 L44 20 L52 40 Z" fill="none" stroke="#c6a15a" stroke-width="1.4"/>
+  <line x1="10" y1="40" x2="54" y2="40" stroke="#d5dbe3" stroke-width="1.2" opacity="0.85"/>
+</svg>
